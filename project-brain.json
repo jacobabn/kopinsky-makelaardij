@@ -1,0 +1,225 @@
+{
+  "company": {
+    "name": "Kopinsky Makelaardij",
+    "city": "Monnickendam",
+    "website": "https://www.kopinskymakelaardij.nl",
+    "phone": "+31 (0) 643 019 075",
+    "email": "rick@kopinskymakelaardij.nl",
+    "address": "Trintel 70, Monnickendam",
+    "tagline": "Dé Makelaar in Waterland",
+    "openingHours": ""
+  },
+  "design": {
+    "colorScheme": "custom-brand",
+    "colorStyle": "classic/corporate with Divi theme, clean layout, white background, blue accent color, professional but slightly dated design with partner logos and property listing grid",
+    "colors": {
+      "primary": "#2ea3f2",
+      "secondary": "#333333",
+      "accent": "#2ea3f2",
+      "background": "#ffffff",
+      "text": "#666666",
+      "onPrimary": "#1a1a2e",
+      "onSecondary": "#ffffff"
+    },
+    "layout": "magazine",
+    "layoutDesc": "Editorial layout, mixed column widths, featured sections, storytelling flow",
+    "typography": {
+      "id": "dm-merriweather",
+      "style": "Friendly professional",
+      "heading": "DM Sans",
+      "body": "Merriweather"
+    }
+  },
+  "seo": {
+    "titleFormat": "{Paginanaam} | Makelaar Monnickendam & Waterland | Kopinsky Makelaardij",
+    "primaryKeywords": [
+      "makelaar Monnickendam",
+      "makelaardij Monnickendam",
+      "huis verkopen Monnickendam",
+      "woning kopen Monnickendam",
+      "makelaar Waterland"
+    ],
+    "localKeywords": [
+      "NVM makelaar Monnickendam",
+      "VBO makelaar Monnickendam",
+      "gratis waardebepaling Monnickendam",
+      "woningwaarde Monnickendam",
+      "makelaar Landsmeer",
+      "makelaar Amsterdam-Noord",
+      "aankoopmakelaar Waterland",
+      "huis taxeren Monnickendam"
+    ],
+    "contentFocus": "Fix all critical SEO gaps: (1) Every page gets a unique H1 containing 'Monnickendam' or relevant area name. (2) Homepage meta title: 'Makelaar Monnickendam & Waterland | Kopinsky Makelaardij' (53 chars). (3) Full RealEstateAgent schema markup on every page with NAP, service area, geo-coordinates, opening hours, and aggregate rating. (4) All 19+ images receive keyword-rich Dutch alt-texts. (5) Create 1500+ word content on the Monnickendam area page naturally incorporating all missing keywords. (6) Add FAQ schema on service pages targeting 'huis verkopen Monnickendam' type queries. (7) Implement breadcrumb schema, sitemap.xml, and robots.txt. (8) Internal linking strategy connecting area pages, service pages, and blog content. (9) Google Business Profile optimization guidance. (10) Core Web Vitals optimization: target LCP < 2.5s (down from 6.6s) through image optimization, critical CSS inlining, font preloading, and eliminating render-blocking Divi resources."
+  },
+  "pages": [
+    {
+      "path": "/",
+      "label": "Home"
+    },
+    {
+      "path": "/over-ons",
+      "label": "Over Ons"
+    },
+    {
+      "path": "/diensten",
+      "label": "Diensten"
+    },
+    {
+      "path": "/werkgebied",
+      "label": "Werkgebied"
+    },
+    {
+      "path": "/contact",
+      "label": "Contact"
+    }
+  ],
+  "buildPlan": {
+    "concept": "A Waterland-inspired editorial storytelling site that positions Kopinsky as the authentic local expert, using a canal-blue and warm terracotta palette with a magazine-style layout featuring rich neighborhood narratives and immersive photography of Monnickendam's historic waterfront character.",
+    "heroApproach": "Cinematic parallax hero with a wide-angle Monnickendam harbor/waterfront image overlaid with a semi-transparent gradient shifting from deep canal-blue (left) to warm terracotta (right). The H1 'Makelaar in Monnickendam, Amsterdam en Waterland' appears as large editorial serif typography with a subtle text-reveal animation on scroll. Below the headline, a compact property search bar with location dropdown (Monnickendam, Landsmeer, Amsterdam-Noord, Waterland) floats over the image. A small animated scroll-indicator shaped like a traditional Dutch house silhouette invites users downward.",
+    "colorUsage": "Primary: deep canal-blue (#1B3A5C) for headers, navigation bar, and footer — evoking Monnickendam's waterfront identity. Secondary: warm terracotta (#C2714F) for CTAs, hover states, and accent borders — referencing traditional Dutch brick architecture. Background: soft off-white (#F7F4F0) with subtle warm undertones. Text: charcoal (#2D2D2D) for body, canal-blue for headings. Subtle use of a muted sage green (#8FA68A) for trust badges, NVM/VBO indicators, and success metrics to suggest the Waterland landscape.",
+    "uniqueElements": [
+      "Interactive 'Waterland Wijkenkaart' — a stylized illustrated map of the region where users can click on Monnickendam, Landsmeer, Amsterdam-Noord, Amsterdam-Oost to see local housing stats, average prices, and neighborhood descriptions, boosting local SEO per area",
+      "Rick Kopinsky 'Persoonlijk Verhaal' editorial strip — a magazine-style feature section with a large professional portrait alongside a first-person narrative about why he chose Monnickendam, building trust through personal storytelling rather than generic corporate text",
+      "Floating 'Gratis Waardebepaling' side tab that slides in from the right edge on scroll, styled as a terracotta bookmark ribbon with a micro-form (address + phone) — persistent but non-intrusive conversion driver targeting the high-value keyword"
+    ]
+  },
+  "images": {
+    "total": 18,
+    "photos": 10,
+    "icons": 8,
+    "files": [
+      {
+        "path": "/images/kopinsky-makelaardij-0.jpg",
+        "alt": "Kopinsky Makelaardij",
+        "size": 6403,
+        "use": "logo"
+      },
+      {
+        "path": "/images/rick-kopinsky-pasfoto-1.jpg",
+        "alt": "Rick Kopinsky pasfoto",
+        "size": 47410,
+        "use": "team"
+      },
+      {
+        "path": "/images/kopinsky-afbeelding-2.png",
+        "alt": "Kopinsky afbeelding",
+        "size": 9893,
+        "use": "about"
+      },
+      {
+        "path": "/images/zuiderzeelaan-92-landsmeer-3.jpg",
+        "alt": "Zuiderzeelaan 92 Landsmeer",
+        "size": 15445,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/vrolikstraat-168-2-amsterdam-4.jpg",
+        "alt": "Vrolikstraat 168-2 Amsterdam",
+        "size": 22960,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/kraaienplein-2-a-amsterdam-5.jpg",
+        "alt": "Kraaienplein 2-A Amsterdam",
+        "size": 17548,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/kraaienplein-2-b-amsterdam-6.jpg",
+        "alt": "Kraaienplein 2-B Amsterdam",
+        "size": 16066,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/overleek-1-a-monnickendam-7.jpg",
+        "alt": "Overleek 1-A Monnickendam",
+        "size": 14689,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/kamillestraat-24-amsterdam-8.jpg",
+        "alt": "Kamillestraat 24 Amsterdam",
+        "size": 16906,
+        "use": "gallery"
+      },
+      {
+        "path": "/images/kopinsky-afbeelding-9.jpg",
+        "alt": "Kopinsky afbeelding",
+        "size": 13879,
+        "use": "background"
+      },
+      {
+        "path": "/images/vbo-logo-10.jpg",
+        "alt": "VBO logo",
+        "size": 41931,
+        "use": "partner-logo"
+      },
+      {
+        "path": "/images/partner-logo-11.png",
+        "alt": "Partner logo",
+        "size": 4086,
+        "use": "partner-logo"
+      },
+      {
+        "path": "/images/nrvt-logo-12.jpg",
+        "alt": "NRVT logo",
+        "size": 8373,
+        "use": "partner-logo"
+      },
+      {
+        "path": "/images/nwwi-logo-13.jpg",
+        "alt": "NWWI logo",
+        "size": 13892,
+        "use": "partner-logo"
+      },
+      {
+        "path": "/images/scvm-logo-14.jpg",
+        "alt": "SCVM logo",
+        "size": 9424,
+        "use": "partner-logo"
+      },
+      {
+        "path": "/images/favicon-15.webp",
+        "alt": "favicon",
+        "size": 344,
+        "use": "logo"
+      },
+      {
+        "path": "/images/favicon-16.webp",
+        "alt": "favicon",
+        "size": 1656,
+        "use": "logo"
+      },
+      {
+        "path": "/images/favicon-17.webp",
+        "alt": "favicon",
+        "size": 1550,
+        "use": "logo"
+      }
+    ]
+  },
+  "content": {
+    "services": [
+      "UW HUIS AANKOPEN",
+      "UW HUIS VERKOPEN",
+      "UW HUIS VERHUREN",
+      "UW HUIS TAXEREN"
+    ],
+    "testimonials": 0,
+    "stats": 1,
+    "areas": [
+      "Amsterdam",
+      "Waterland",
+      "Landsmeer",
+      "Monnickendam",
+      "Amsterdam-Oost",
+      "Amsterdam-Noord"
+    ]
+  },
+  "deployment": {
+    "github": "https://github.com/jacobabn/kopinsky-makelaardij",
+    "domain": "https://kopinsky-makelaardij.abn.company",
+    "builtBy": "A Brand New Company (ABN)",
+    "builtAt": "2026-03-25T23:48:51.971Z"
+  }
+}
